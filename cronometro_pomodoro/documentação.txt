@@ -1,0 +1,23 @@
+# Adiciona a pasta e os arquivos criados ao rastreamento git add cronometro_pomodoro/
+
+# Registra essa organização como a "Versão 1" na linha principal (main) git commit -m "feat: estrutura inicial na subpasta cronometro_pomodoro"
+
+# Envia para o seu GitHub git push origin main 2. Criando uma "Nova Linha do Tempo" (Nova Versão) Para começar a mexer no código sem alterar a versão antiga que já está no GitHub:
+
+# Cria e já pula para uma nova ramificação (branch) git checkout -b versao-02 Agora, tudo o que você fizer aqui não afetará a main até que você decida.
+
+3. Salvando o progresso na Nova Versão Sempre que terminar uma alteração na versao-02:
+
+# Prepara as mudanças git add .
+
+# Grava a alteração com uma mensagem técnica (Padrão SENAI) git commit -m "upd: implementa lógica do timer"
+
+# Envia essa ramificação específica para o GitHub git push origin versao-02
+
+4. Como alternar entre as versões (O "Pulo") Se você precisar que a versão antiga fique disponível na sua tela agora:
+
+Para voltar à Versão 1 (Antiga): git checkout main
+
+Para voltar à Versão 2 (Nova): git checkout versao-02
+
+5. Resumo de Consulta (Rastreabilidade) Para ver como suas versões estão organizadas no histórico:
